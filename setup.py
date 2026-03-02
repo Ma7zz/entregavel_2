@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
             'publisher = entregavel_2.publisher:main',
+            'subscriber = entregavel_2.subscriber:main'
         ],
     },
 )
